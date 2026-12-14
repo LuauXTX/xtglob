@@ -12,3 +12,4 @@ Desktop.ini
 *.swo
 *~
 !/xtpkg.lock
+/xtglob-*.json

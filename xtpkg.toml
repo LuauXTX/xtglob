@@ -1,9 +1,15 @@
 [package]
-"entry" = "src/main.luau"
-"name" = "xtglob"
-"version" = "0.1.0"
+name = "xtglob"
+version = "0.1.0"
+description = "Compiled, dependency-free path glob matching for LuauXTX"
+entry = "init.luau"
+license = "MIT"
+repository = "https://github.com/LuauXTX/xtglob"
 
 [dependencies]
 
 [scripts]
-"start" = "luauxtx src/main.luau"
+test = "luauxtx tests/run.luau"
+bench = "luauxtx benchmarks/run.luau"
+bench-native = "luauxtx --native benchmarks/run.luau"
+bench-interpreted = "luauxtx --no-native benchmarks/run.luau"
