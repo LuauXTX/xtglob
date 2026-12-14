@@ -1,0 +1,9 @@
+[package]
+"entry" = "src/main.luau"
+"name" = "xtglob"
+"version" = "0.1.0"
+
+[dependencies]
+
+[scripts]
+"start" = "luauxtx src/main.luau"
